@@ -15,9 +15,7 @@ dist/
 npm-debug.log*
 
 # Databases
-*.db
 *.sqlite3
-dsa_problems.db
 
 # OS / Editor Files
 .DS_Store
